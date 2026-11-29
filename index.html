@@ -14,7 +14,7 @@
 <main class="wrap"><section class="panel" id="buscador"><h2>Encontrá tu tutoría</h2><div class="muted">Elegí una materia o un lugar. Podés combinar los filtros.</div>
 <div class="filters"><div><label for="subject">Materia</label><select id="subject"></select></div><div><label for="place">Lugar</label><select id="place"></select></div></div>
 <div class="chips" id="chips" aria-label="Materias"></div><div class="tools"><span id="count" role="status"></span><button class="action" id="reset">Limpiar filtros</button><button class="action" id="copy">Copiar horarios</button><button class="action primary" id="share">Compartir por WhatsApp</button></div>
-<div class="notice">📅 Cronograma del 1 al 22 de diciembre. Sin actividades el 7 y 8 de diciembre.</div><div class="cards" id="results"></div></section>
+<div class="notice">📅 Cronograma del 30 de noviembre al 22 de diciembre. Sin actividades el 7 y 8 de diciembre.</div><div class="cards" id="results"></div></section>
 <section class="agenda"><h2>Jornadas en los barrios</h2><p class="muted">Seleccioná una jornada para consultar las materias y los horarios.</p><div class="events" id="events"></div></section></main>
 <footer><p><strong>Dirección de Educación</strong></p><p>Secretaría de Desarrollo Social · Municipalidad de la Ciudad de Belén</p><p>Catamarca, Argentina</p></footer><div id="toast" role="status" hidden></div>
 <script>
@@ -35,7 +35,8 @@ const oferta={
 "Física":[s(0,recurrente([1,5]),"Lunes y viernes","8 a 12 hs."),s(1,recurrente([3]),"Miércoles","8 a 12 hs."),...barrios("8 a 12 hs."),...sab],
 "Geografía":[s(0,recurrente(semana),"Lunes a viernes","8 a 12 hs. y 16 a 18 hs."),s(1,recurrente([3]),"Miércoles","8 a 12 hs."),...barrios("8 a 12 hs."),s(5,recurrente(semana),"Lunes a viernes","15 a 19 hs."),s(5,recurrente([6]),"Sábados","9 a 12 hs. y 15 a 18 hs."),...sab.slice(1)],
 "Biología":[s(0,recurrente([6]),"Sábados","15 a 18 hs."),...sab],
-"Historia":[s(0,recurrente([6]),"Sábados","15 a 18 hs."),...sab],
+//"Historia":[s(0,recurrente([6]),"Sábados","15 a 18 hs."),...sab],
+"Historia":[s(0,recurrente([1,5]),"Lunes","8 a 10 hs."),s(0,recurrente([6])),s(1,recurrente([3]),"Miércoles","8 a 10 hs."),...barrios("8 a 10 hs."),...sab],
 "TIC":[s(0,recurrente([6]),"Sábados","9 a 12 hs. y 15 a 18 hs.")]};
 const $=id=>document.getElementById(id);
 const subject=$("subject"), place=$("place");
