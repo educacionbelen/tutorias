@@ -30,7 +30,7 @@ s(5,fechas(5),"Sábado 5/12","9 a 12 hs."),s(6,fechas(12),"Sábado 12/12","9 a 1
 const barrios=(h,ht=h)=>[s(2,fechas(1,15),"Martes 1 y 15/12",h),s(3,fechas(3,17),"Jueves 3 y 17/12",ht),s(4,fechas(10),"Jueves 10/12",ht)];
 const oferta={
 "Lengua":[s(0,recurrente([1,5]),"Lunes y viernes","8 a 10 hs."),s(0,recurrente([6]),"Sábados","15 a 18 hs."),s(1,recurrente([3]),"Miércoles","8 a 10 hs."),...barrios("8 a 10 hs."),...sab],
-"Matemática":[s(0,recurrente([6]),"Sábados","15 a 18 hs."),...sab],
+"Matemática":[s(0,fechas(12,19),"Sábados 12 y 19/12","15 a 18 hs."),...sab.slice(1)],
 "Química":[s(0,recurrente(semana),"Lunes a viernes","8 a 12 hs."),s(1,recurrente(semana),"Lunes a viernes","8 a 10 hs. y 16 a 18 hs."),...barrios("8 a 12 hs.","8 a 10 hs."),...sab],
 "Física":[s(0,recurrente([1,5]),"Lunes y viernes","8 a 12 hs."),s(1,recurrente([3]),"Miércoles","8 a 12 hs."),...barrios("8 a 12 hs."),...sab],
 "Geografía":[s(0,recurrente(semana),"Lunes a viernes","8 a 12 hs. y 16 a 18 hs."),s(1,recurrente([3]),"Miércoles","8 a 12 hs."),...barrios("8 a 12 hs."),s(5,recurrente(semana),"Lunes a viernes","15 a 19 hs."),s(5,recurrente([6]),"Sábados","9 a 12 hs. y 15 a 18 hs."),...sab.slice(1)],
